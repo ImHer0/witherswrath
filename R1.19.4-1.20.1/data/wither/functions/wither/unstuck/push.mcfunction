@@ -74,4 +74,4 @@ execute rotated ~ 0 if block ~ ~0.5 ~ water run data merge entity @e[type=minecr
     execute if block ~ ~8 ~ bedrock run function wither:wither/motion/down
     execute if block ~ ~9 ~ bedrock run function wither:wither/motion/down
 
-schedule function wither:wither/unstuckbreak 5t
+schedule function wither:wither/unstuck/break 5t

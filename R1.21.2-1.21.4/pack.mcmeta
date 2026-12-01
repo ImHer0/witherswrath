@@ -1,10 +1,21 @@
 {
    "pack": {
-	   "pack_format": 57,
-	   "description": "\u00A7f\u00A7lThe Wither Revamp!",
-	   "supported_formats": [
-		  57,
-		  61
-		]
+      "pack_format": 57,
+      "description": "\u00a7f\u00a7lThe Wither Revamp!",
+      "supported_formats": [
+         57,
+         61
+      ]
+   },
+   "overlays": {
+      "entries": [
+         {
+            "formats": [
+               46,
+               55
+            ],
+            "directory": "rp_pre1216"
+         }
+      ]
    }
 }

@@ -1,12 +1,23 @@
 {
    "pack": {
-	   "pack_format": 71,
-	   "description": "\u00A7f\u00A7lThe Wither Revamp!",
-	   "supported_formats": [
-		  71,
-		  88
-		],
-		"min_format": 71,
-		"max_format": 88
+      "pack_format": 71,
+      "description": "\u00a7f\u00a7lThe Wither Revamp!",
+      "supported_formats": [
+         71,
+         88
+      ],
+      "min_format": 71,
+      "max_format": 88
+   },
+   "overlays": {
+      "entries": [
+         {
+            "formats": [
+               46,
+               55
+            ],
+            "directory": "rp_pre1216"
+         }
+      ]
    }
 }

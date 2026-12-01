@@ -1,6 +1,6 @@
 
 # PREVENTS MORE THAN 1 WITHER ALIVE
-execute unless score witherCount witherCount matches 1 unless score witherCount witherCount matches 0 run function wither:wither/check
+execute unless score witherCount witherCount matches 1 unless score witherCount witherCount matches 0 run function wither:wither/lifecycle/check
 
 execute as @e[type=wither_skeleton,nbt={Tags:["wArcher"]},limit=1,sort=random] at @e[type=blaze,nbt={Tags: ["wArcher"]},sort=nearest,limit=1] unless block ~ ~-.1 ~ air run ride @s dismount
 #execute if entity @e[type=blaze,nbt={Tags: ["wArcher"]}] unless data entity @e[type=blaze,limit=1] {Passengers: [{}]} run kill @e[type=blaze,limit=1]
@@ -23,3 +23,9 @@ execute if score enraged wenraged matches 1 at @e[type=minecraft:wither,limit=1,
 execute if score enraged wenraged matches 1 at @e[type=minecraft:wither,limit=1,sort=nearest] run particle minecraft:soul_fire_flame ~ ~1 ~ 1 1 1 .01 10 normal
 
 schedule function wither:5tick 5t
+# Boss music stops for players who leave the fight (#14)
+execute if score witherCount witherCount matches 1.. as @a at @s unless entity @e[type=minecraft:wither,distance=..100] run stopsound @s record minecraft:wither.phase1
+execute if score witherCount witherCount matches 1.. as @a at @s unless entity @e[type=minecraft:wither,distance=..100] run stopsound @s record minecraft:wither.phase2
+
+# Wither drifts back down when every player is far below it (#33: elytra/spear fights sent it to y 900)
+execute if score witherCount witherCount matches 1.. as @e[type=minecraft:wither,tag=Bedrock,limit=1] at @s unless entity @a[distance=..24] positioned ~-64 ~-300 ~-64 if entity @a[dx=128,dy=276,dz=128] at @s run tp @s ~ ~-1.5 ~

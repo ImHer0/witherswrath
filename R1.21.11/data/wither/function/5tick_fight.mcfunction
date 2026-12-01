@@ -45,3 +45,10 @@ execute if entity @e[type=minecraft:wither,tag=Bedrock,limit=1] run function wit
 execute if entity @e[type=minecraft:wither,tag=Dash,limit=1] run function wither:wither/hit/hit4
 execute if entity @e[type=minecraft:wither,tag=Charge,limit=1] run function wither:wither/hit/hit3
 execute if entity @e[type=minecraft:wither,tag=Wither,limit=1] run function wither:wither/hit/hit2
+
+# Boss music stops for players who leave the fight (#14)
+execute as @a at @s unless entity @e[type=minecraft:wither,distance=..100] run stopsound @s record minecraft:wither.phase1
+execute as @a at @s unless entity @e[type=minecraft:wither,distance=..100] run stopsound @s record minecraft:wither.phase2
+
+# Wither drifts back down when every player is far below it (#33: elytra/spear fights sent it to y 900)
+execute as @e[type=minecraft:wither,tag=Bedrock,limit=1] at @s unless entity @a[distance=..24] positioned ~-64 ~-300 ~-64 if entity @a[dx=128,dy=276,dz=128] at @s run tp @s ~ ~-1.5 ~
