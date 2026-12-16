@@ -1,4 +1,4 @@
-advancement revoke @s only wither:wither/defeated_wither
+function wither:advancement/revoke_self {id:"defeated_wither"}
 
 schedule function wither:nether_star/main 1t
 

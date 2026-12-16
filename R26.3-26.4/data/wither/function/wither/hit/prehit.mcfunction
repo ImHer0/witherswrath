@@ -1,5 +1,5 @@
 # Ran by advancements for hitting the wither with a sword before half hp
-advancement revoke @s only wither:wither/prehit_wither
+function wither:advancement/revoke_self {id:"prehit_wither"}
 
 execute if entity @e[type=wither,scores={Health=310..600}] unless data storage wither:options {toggleanimation:Bedrock} if data storage wither:options {toggleboomtp:Enabled} as @e[type=minecraft:wither,sort=arbitrary,limit=1] at @s run effect give @e[distance=..1] resistance 1 10 true
 execute if entity @e[type=wither,scores={Health=310..600}] unless data storage wither:options {toggleanimation:Bedrock} if data storage wither:options {toggleboomtp:Enabled} as @e[type=minecraft:wither,sort=arbitrary,limit=1] at @s run data merge entity @s {active_effects:[{id:"minecraft:resistance",amplifier:20,duration:3,show_particles:0b}]}

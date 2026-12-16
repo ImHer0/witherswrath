@@ -14,3 +14,4 @@ R26.1-beta/
 .upload_state.json
 .retry_cf_done.json
 changelog-*.md
+release-*/

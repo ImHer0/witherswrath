@@ -1,5 +1,5 @@
 # Ran by advancements for summoning the Wither
-advancement revoke @s only wither:wither/hit_wither
+function wither:advancement/revoke_self {id:"hit_wither"}
 
 # Execute as the nearest Wither to calculate ITS health change
 # Remembers who hit so the damage is credited to them in the fight report

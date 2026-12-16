@@ -1,5 +1,5 @@
 # Ran by advancements for attacking the Wither
-advancement revoke @s only wither:wither/hit2_wither
+function wither:advancement/revoke_self {id:"hit2_wither"}
 
 execute as @e[type=wither,limit=1,sort=nearest] store result score @s Health run data get entity @s Health
 # Once per fight, and only for the fight Wither that still has its Wither tag

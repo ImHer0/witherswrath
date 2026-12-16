@@ -34,8 +34,8 @@ function wither:stats/rank_loop
 tellraw @a[tag=wither.fighter] ""
 
 # CHALLENGES
-execute if score #time wither.stats matches ..5999 run advancement grant @a[tag=wither.fighter] only wither:wither/swift_wrath
-execute if score #deaths wither.stats matches 0 run advancement grant @a[tag=wither.fighter] only wither:wither/untouchable
+execute if score #time wither.stats matches ..5999 run function wither:advancement/grant_challenge {id:"swift_wrath"}
+execute if score #deaths wither.stats matches 0 run function wither:advancement/grant_challenge {id:"untouchable"}
 
 tag @a remove wither.ranked
 tag @a remove wither.fighter

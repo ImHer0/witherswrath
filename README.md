@@ -101,5 +101,10 @@ Click below to view or download the data pack in other platforms:
 ### **Server Usage**  
 If you're using this on a server, I’d appreciate feedback on any potential performance impacts. Due to limited testing with larger player groups, there might be areas needing optimisation.
 
+### **Using an advancement blocker?**
+Wither's Wrath uses hidden advancements to tell when you hit or kill the Wither or kill one of its skeletons. Keep those enabled so the fight works properly.
+
+If you just want to hide the two challenges on 1.21 and newer, block only `wither:wither/swift_wrath` and `wither:wither/untouchable`.
+
 ### **Permissions**  
 Feel free to use this in any packs, modify it, and make it look more polished or fancy!

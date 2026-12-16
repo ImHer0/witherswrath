@@ -38,17 +38,17 @@ scoreboard objectives remove wither.variant
 team remove Wither
 team remove WitherElite
 
-advancement revoke @a only wither:wither/defeated_skeleton
-advancement revoke @a only wither:wither/defeated_wither
-advancement revoke @a only wither:wither/hit_wither
-advancement revoke @a only wither:wither/hit2_wither
-advancement revoke @a only wither:wither/hit3_wither
-advancement revoke @a only wither:wither/hit4_wither
-advancement revoke @a only wither:wither/hit5_wither
-advancement revoke @a only wither:wither/hit6_wither
-advancement revoke @a only wither:wither/prehit_wither
-advancement revoke @a only wither:wither/swift_wrath
-advancement revoke @a only wither:wither/untouchable
+function wither:advancement/revoke_all_players {id:"defeated_skeleton"}
+function wither:advancement/revoke_all_players {id:"defeated_wither"}
+function wither:advancement/revoke_all_players {id:"hit_wither"}
+function wither:advancement/revoke_all_players {id:"hit2_wither"}
+function wither:advancement/revoke_all_players {id:"hit3_wither"}
+function wither:advancement/revoke_all_players {id:"hit4_wither"}
+function wither:advancement/revoke_all_players {id:"hit5_wither"}
+function wither:advancement/revoke_all_players {id:"hit6_wither"}
+function wither:advancement/revoke_all_players {id:"prehit_wither"}
+function wither:advancement/revoke_all_players {id:"swift_wrath"}
+function wither:advancement/revoke_all_players {id:"untouchable"}
 
 schedule clear wither:wither/bedrock/death/deadbedrock1t
 schedule clear wither:wither/bedrock/death/deadbedrock2t
